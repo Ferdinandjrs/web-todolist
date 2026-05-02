@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <div class = "container">
+
+            <div class="profile">
+                <h3 id="user-name">Hendra</h3>
+                <p id="user-role">Karyawan</p>
+                <p id="current-time"></p>
+            </div>
+            <h2>Todo App</h2>
+                <div class="input-group">
+                    <input 
+                    id="input" 
+                    type="text" 
+                    placeholder="Masukkan list aktivitas anda">
+
+                    <select id="priority">
+                        <option value="low">Low</option>
+                        <option value="medium">Medium</option>
+                        <option option value="high">High</option>
+                    </select>
+
+                    <button 
+                        id="add-btn">Add
+                    </button>
+                </div>
+            
+                <div class="date-row">
+                    <label for="due-date">Deadline</label>
+                    <input id="due-date" type="date">
+                </div>
+
+                <div class = "filters">
+                    <button class="filter active" data-filter="all">All</button>
+                    <button class="filter" data-filter="active">Active</button>
+                    <button class="filter" data-filter="done">Done</button>
+                    <button class="filter" data-filter="overdue">Overdue</button>
+                </div>
+ 
+            <div >
+                <ul id = "todolist"></ul>
+            </div>
+
+            <div>
+                <button id="delete-all-btn">
+                    Delete All Tasks
+                </button>
+            </div>
+        </div>
+</body>
+<script src="main.js"></script>
+</html>
